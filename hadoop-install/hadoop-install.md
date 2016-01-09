@@ -62,12 +62,15 @@ $ sudo adduser --ingroup cloud hduser
 
 #####执行
 - 格式化文件系统：
+
  `$ bin/hdfs namenode -format`
 
-- 开始hdfs文件系统
+- 开始hdfs文件系统:
+
  `  $ sbin/start-dfs.sh`
 
 - 查看运行状态
+
  `http://hadoop.cloud:50070/`
 
 - 简单操作：
@@ -118,15 +121,15 @@ etc/hadoop/yarn-site.xml:
 ```
 
 - 开始yarn
-Start ResourceManager daemon and NodeManager daemon:
-  $ sbin/start-yarn.sh
-Browse the web interface for the ResourceManager; by default it is available at:
+
+  `$ sbin/start-yarn.sh`
 
 - 通过浏览器查看：
-ResourceManager - http://localhost:8088/
 
--停止停止yarn
-When you're done, stop the daemons with:
+`http://localhost:8088/`
+
+-停止yarn
+```
   $ sbin/stop-yarn.sh
 ```
 
